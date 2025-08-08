@@ -1,0 +1,291 @@
+1/80: ALEXNET with 57.41M parameters...done in 0.77 sec, total param norm=66.67
+Running evaluation for alexnet...
+testing: top1=1.640, top5=7.000 (10000 eval samples, time=3.43 seconds)
+
+2/80: CONVNEXT_BASE with 87.67M parameters...done in 4.05 sec, total param norm=223.56
+Running evaluation for convnext_base...
+testing: top1=1.080, top5=5.190 (10000 eval samples, time=20.19 seconds)
+
+3/80: CONVNEXT_LARGE with 196.38M parameters...done in 4.11 sec, total param norm=277.09
+Running evaluation for convnext_large...
+testing: top1=1.030, top5=5.230 (10000 eval samples, time=38.24 seconds)
+
+4/80: CONVNEXT_SMALL with 49.53M parameters...done in 4.08 sec, total param norm=195.95
+Running evaluation for convnext_small...
+testing: top1=1.270, top5=5.150 (10000 eval samples, time=13.98 seconds)
+
+5/80: CONVNEXT_TINY with 27.90M parameters...done in 1.90 sec, total param norm=140.12
+Running evaluation for convnext_tiny...
+testing: top1=1.260, top5=5.160 (10000 eval samples, time=8.81 seconds)
+
+6/80: DENSENET121 with 7.06M parameters...done in 3.84 sec, total param norm=200.44
+Running evaluation for densenet121...
+testing: top1=3.660, top5=16.730 (10000 eval samples, time=7.83 seconds)
+
+7/80: DENSENET161 with 26.69M parameters...done in 4.97 sec, total param norm=320.02
+Running evaluation for densenet161...
+testing: top1=2.860, top5=13.270 (10000 eval samples, time=12.64 seconds)
+
+8/80: DENSENET169 with 12.65M parameters...done in 5.21 sec, total param norm=272.60
+Running evaluation for densenet169...
+testing: top1=3.690, top5=17.110 (10000 eval samples, time=9.06 seconds)
+
+9/80: DENSENET201 with 18.29M parameters...done in 6.44 sec, total param norm=325.99
+Running evaluation for densenet201...
+testing: top1=3.710, top5=17.340 (10000 eval samples, time=11.53 seconds)
+
+10/80: EFFICIENTNET_B0 with 4.14M parameters...done in 2.63 sec, total param norm=167.52
+Running evaluation for efficientnet_b0...
+testing: top1=1.260, top5=5.910 (10000 eval samples, time=3.97 seconds)
+
+11/80: EFFICIENTNET_B1 with 6.64M parameters...done in 3.66 sec, total param norm=204.27
+Running evaluation for efficientnet_b1...
+testing: top1=1.230, top5=5.800 (10000 eval samples, time=4.50 seconds)
+
+12/80: EFFICIENTNET_B2 with 7.84M parameters...done in 3.59 sec, total param norm=212.73
+Running evaluation for efficientnet_b2...
+testing: top1=1.260, top5=5.780 (10000 eval samples, time=4.58 seconds)
+
+13/80: EFFICIENTNET_B3 with 10.85M parameters...done in 4.10 sec, total param norm=240.34
+Running evaluation for efficientnet_b3...
+testing: top1=1.160, top5=5.790 (10000 eval samples, time=4.75 seconds)
+
+14/80: EFFICIENTNET_B4 with 17.73M parameters...done in 4.92 sec, total param norm=284.58
+Running evaluation for efficientnet_b4...
+testing: top1=1.220, top5=6.090 (10000 eval samples, time=5.13 seconds)
+
+15/80: EFFICIENTNET_B5 with 28.55M parameters...done in 6.03 sec, total param norm=335.03
+Running evaluation for efficientnet_b5...
+testing: top1=1.150, top5=5.580 (10000 eval samples, time=5.67 seconds)
+
+16/80: EFFICIENTNET_B6 with 40.97M parameters...done in 6.95 sec, total param norm=381.88
+Running evaluation for efficientnet_b6...
+testing: top1=1.090, top5=5.680 (10000 eval samples, time=6.26 seconds)
+
+17/80: EFFICIENTNET_B7 with 64.04M parameters...done in 8.73 sec, total param norm=449.17
+Running evaluation for efficientnet_b7...
+testing: top1=1.100, top5=5.530 (10000 eval samples, time=7.08 seconds)
+
+18/80: EFFICIENTNET_V2_L with 117.36M parameters...done in 10.98 sec, total param norm=570.27
+Running evaluation for efficientnet_v2_l...
+testing: top1=1.250, top5=6.080 (10000 eval samples, time=8.15 seconds)
+
+19/80: EFFICIENTNET_V2_M with 52.99M parameters...done in 7.74 sec, total param norm=431.51
+Running evaluation for efficientnet_v2_m...
+testing: top1=1.210, top5=6.150 (10000 eval samples, time=6.46 seconds)
+
+20/80: EFFICIENTNET_V2_S with 20.31M parameters...done in 4.95 sec, total param norm=311.64
+Running evaluation for efficientnet_v2_s...
+testing: top1=1.440, top5=6.430 (10000 eval samples, time=5.34 seconds)
+
+21/80: GOOGLENET with 10.24M parameters...done in 2.19 sec, total param norm=97.67
+Running evaluation for googlenet...
+testing: top1=4.180, top5=20.080 (10000 eval samples, time=3.88 seconds)
+
+24/80: MNASNET0_5 with 1.07M parameters...done in 1.65 sec, total param norm=110.32
+Running evaluation for mnasnet0_5...
+testing: top1=0.660, top5=4.480 (10000 eval samples, time=3.61 seconds)
+
+25/80: MNASNET0_75 with 2.02M parameters...done in 1.44 sec, total param norm=129.84
+Running evaluation for mnasnet0_75...
+testing: top1=1.000, top5=5.070 (10000 eval samples, time=3.61 seconds)
+
+26/80: MNASNET1_0 with 3.23M parameters...done in 1.43 sec, total param norm=145.43
+Running evaluation for mnasnet1_0...
+testing: top1=1.340, top5=5.850 (10000 eval samples, time=3.60 seconds)
+
+27/80: MNASNET1_3 with 5.13M parameters...done in 1.53 sec, total param norm=164.50
+Running evaluation for mnasnet1_3...
+testing: top1=1.060, top5=5.190 (10000 eval samples, time=3.69 seconds)
+
+28/80: MOBILENET_V2 with 2.35M parameters...done in 1.64 sec, total param norm=138.61
+Running evaluation for mobilenet_v2...
+testing: top1=1.120, top5=6.140 (10000 eval samples, time=5.80 seconds)
+
+29/80: MOBILENET_V3_LARGE with 4.33M parameters...done in 2.00 sec, total param norm=129.82
+Running evaluation for mobilenet_v3_large...
+testing: top1=1.100, top5=5.810 (10000 eval samples, time=5.67 seconds)
+
+30/80: MOBILENET_V3_SMALL with 1.62M parameters...done in 1.61 sec, total param norm=95.96
+Running evaluation for mobilenet_v3_small...
+testing: top1=1.040, top5=5.930 (10000 eval samples, time=6.18 seconds)
+
+31/80: REGNET_X_16GF with 52.43M parameters...done in 2.24 sec, total param norm=247.83
+Running evaluation for regnet_x_16gf...
+testing: top1=4.120, top5=17.700 (10000 eval samples, time=5.73 seconds)
+
+32/80: REGNET_X_1_6GF with 8.37M parameters...done in 1.53 sec, total param norm=159.16
+Running evaluation for regnet_x_1_6gf...
+testing: top1=1.260, top5=5.510 (10000 eval samples, time=3.98 seconds)
+
+33/80: REGNET_X_32GF with 105.54M parameters...done in 2.24 sec, total param norm=308.17
+Running evaluation for regnet_x_32gf...
+testing: top1=2.230, top5=9.110 (10000 eval samples, time=7.82 seconds)
+
+34/80: REGNET_X_3_2GF with 14.39M parameters...done in 2.50 sec, total param norm=189.90
+Running evaluation for regnet_x_3_2gf...
+testing: top1=1.570, top5=9.010 (10000 eval samples, time=4.72 seconds)
+
+35/80: REGNET_X_400MF with 5.14M parameters...done in 2.25 sec, total param norm=149.69
+Running evaluation for regnet_x_400mf...
+testing: top1=1.060, top5=5.810 (10000 eval samples, time=3.98 seconds)
+
+36/80: REGNET_X_800MF with 6.65M parameters...done in 1.71 sec, total param norm=147.52
+Running evaluation for regnet_x_800mf...
+testing: top1=1.360, top5=5.520 (10000 eval samples, time=3.73 seconds)
+
+37/80: REGNET_X_8GF with 37.84M parameters...done in 2.26 sec, total param norm=227.30
+Running evaluation for regnet_x_8gf...
+testing: top1=2.150, top5=10.550 (10000 eval samples, time=5.11 seconds)
+
+38/80: REGNET_Y_128GF with 638.16M parameters...done in 4.30 sec, total param norm=522.26
+Running evaluation for regnet_y_128gf...
+testing: top1=1.930, top5=8.910 (10000 eval samples, time=27.30 seconds)
+
+39/80: REGNET_Y_16GF with 80.87M parameters...done in 2.86 sec, total param norm=283.61
+Running evaluation for regnet_y_16gf...
+testing: top1=2.190, top5=10.300 (10000 eval samples, time=6.89 seconds)
+
+40/80: REGNET_Y_1_6GF with 10.40M parameters...done in 4.25 sec, total param norm=188.18
+Running evaluation for regnet_y_1_6gf...
+testing: top1=0.890, top5=4.790 (10000 eval samples, time=5.25 seconds)
+
+41/80: REGNET_Y_32GF with 141.71M parameters...done in 3.18 sec, total param norm=323.24
+Running evaluation for regnet_y_32gf...
+testing: top1=2.320, top5=10.910 (10000 eval samples, time=8.34 seconds)
+
+42/80: REGNET_Y_3_2GF with 18.07M parameters...done in 3.34 sec, total param norm=214.07
+Running evaluation for regnet_y_3_2gf...
+testing: top1=1.010, top5=5.190 (10000 eval samples, time=5.03 seconds)
+
+43/80: REGNET_Y_400MF with 3.95M parameters...done in 2.64 sec, total param norm=135.86
+Running evaluation for regnet_y_400mf...
+testing: top1=1.110, top5=6.350 (10000 eval samples, time=4.14 seconds)
+
+44/80: REGNET_Y_800MF with 5.73M parameters...done in 2.39 sec, total param norm=144.14
+Running evaluation for regnet_y_800mf...
+testing: top1=1.370, top5=6.240 (10000 eval samples, time=4.00 seconds)
+
+45/80: REGNET_Y_8GF with 37.57M parameters...done in 2.72 sec, total param norm=238.01
+Running evaluation for regnet_y_8gf...
+testing: top1=1.970, top5=9.250 (10000 eval samples, time=5.18 seconds)
+
+46/80: RESNET101 with 42.71M parameters...done in 3.23 sec, total param norm=244.77
+Running evaluation for resnet101...
+testing: top1=4.610, top5=20.190 (10000 eval samples, time=8.56 seconds)
+
+47/80: RESNET152 with 58.35M parameters...done in 4.88 sec, total param norm=292.54
+Running evaluation for resnet152...
+testing: top1=4.580, top5=20.160 (10000 eval samples, time=11.00 seconds)
+
+48/80: RESNET18 with 11.23M parameters...done in 0.68 sec, total param norm=68.98
+Running evaluation for resnet18...
+testing: top1=4.360, top5=19.810 (10000 eval samples, time=3.67 seconds)
+
+49/80: RESNET34 with 21.34M parameters...done in 0.99 sec, total param norm=90.17
+Running evaluation for resnet34...
+testing: top1=4.570, top5=19.760 (10000 eval samples, time=4.54 seconds)
+
+50/80: RESNET50 with 23.71M parameters...done in 1.67 sec, total param norm=175.19
+Running evaluation for resnet50...
+testing: top1=4.810, top5=20.410 (10000 eval samples, time=6.44 seconds)
+
+51/80: RESNEXT101_32X8D with 86.95M parameters...done in 3.27 sec, total param norm=335.33
+Running evaluation for resnext101_32x8d...
+testing: top1=1.880, top5=8.980 (10000 eval samples, time=14.76 seconds)
+
+52/80: RESNEXT101_64X4D with 81.61M parameters...done in 3.01 sec, total param norm=334.99
+Running evaluation for resnext101_64x4d...
+testing: top1=1.550, top5=7.210 (10000 eval samples, time=14.87 seconds)
+
+53/80: RESNEXT50_32X4D with 23.18M parameters...done in 1.55 sec, total param norm=196.76
+Running evaluation for resnext50_32x4d...
+testing: top1=1.580, top5=7.450 (10000 eval samples, time=7.60 seconds)
+
+54/80: SHUFFLENET_V2_X0_5 with 0.44M parameters...done in 1.77 sec, total param norm=71.93
+Running evaluation for shufflenet_v2_x0_5...
+testing: top1=1.190, top5=5.510 (10000 eval samples, time=3.73 seconds)
+
+55/80: SHUFFLENET_V2_X1_0 with 1.36M parameters...done in 1.67 sec, total param norm=97.98
+Running evaluation for shufflenet_v2_x1_0...
+testing: top1=1.130, top5=5.330 (10000 eval samples, time=3.75 seconds)
+
+56/80: SHUFFLENET_V2_X1_5 with 2.58M parameters...done in 1.76 sec, total param norm=116.83
+Running evaluation for shufflenet_v2_x1_5...
+testing: top1=1.170, top5=5.980 (10000 eval samples, time=3.85 seconds)
+
+57/80: SHUFFLENET_V2_X2_0 with 5.55M parameters...done in 1.71 sec, total param norm=139.38
+Running evaluation for shufflenet_v2_x2_0...
+testing: top1=1.180, top5=5.110 (10000 eval samples, time=3.97 seconds)
+
+58/80: SQUEEZENET1_0 with 0.79M parameters...done in 0.89 sec, total param norm=28.49
+Running evaluation for squeezenet1_0...
+testing: top1=1.000, top5=5.000 (10000 eval samples, time=3.04 seconds)
+
+59/80: SQUEEZENET1_1 with 0.77M parameters...done in 0.74 sec, total param norm=28.33
+Running evaluation for squeezenet1_1...
+testing: top1=1.000, top5=5.000 (10000 eval samples, time=3.02 seconds)
+
+60/80: SWIN_B with 86.85M parameters...done in 4.14 sec, total param norm=237.78
+Running evaluation for swin_b...
+testing: top1=0.920, top5=5.350 (10000 eval samples, time=11.77 seconds)
+
+61/80: SWIN_S with 48.91M parameters...done in 4.10 sec, total param norm=209.79
+Running evaluation for swin_s...
+testing: top1=1.200, top5=4.930 (10000 eval samples, time=8.74 seconds)
+
+62/80: SWIN_T with 27.60M parameters...done in 1.97 sec, total param norm=156.08
+Running evaluation for swin_t...
+testing: top1=1.010, top5=5.640 (10000 eval samples, time=6.02 seconds)
+
+63/80: SWIN_V2_B with 87.01M parameters...done in 5.78 sec, total param norm=207.00
+Running evaluation for swin_v2_b...
+testing: top1=1.250, top5=5.270 (10000 eval samples, time=15.64 seconds)
+
+64/80: SWIN_V2_S with 49.05M parameters...done in 6.09 sec, total param norm=183.94
+Running evaluation for swin_v2_s...
+testing: top1=1.460, top5=5.510 (10000 eval samples, time=11.22 seconds)
+
+65/80: SWIN_V2_T with 27.66M parameters...done in 2.59 sec, total param norm=137.91
+Running evaluation for swin_v2_t...
+testing: top1=1.460, top5=5.470 (10000 eval samples, time=7.31 seconds)
+
+66/80: VGG11 with 129.18M parameters...done in 0.42 sec, total param norm=68.19
+Running evaluation for vgg11...
+testing: top1=1.000, top5=4.670 (10000 eval samples, time=4.80 seconds)
+
+67/80: VGG11_BN with 129.18M parameters...done in 0.54 sec, total param norm=85.73
+Running evaluation for vgg11_bn...
+testing: top1=1.000, top5=4.780 (10000 eval samples, time=5.31 seconds)
+
+68/80: VGG13 with 129.36M parameters...done in 0.48 sec, total param norm=68.88
+Running evaluation for vgg13...
+testing: top1=1.000, top5=4.820 (10000 eval samples, time=5.13 seconds)
+
+69/80: VGG13_BN with 129.37M parameters...done in 0.64 sec, total param norm=84.47
+Running evaluation for vgg13_bn...
+testing: top1=1.000, top5=4.500 (10000 eval samples, time=4.28 seconds)
+
+70/80: VGG16 with 134.67M parameters...done in 0.56 sec, total param norm=70.81
+Running evaluation for vgg16...
+testing: top1=1.000, top5=4.750 (10000 eval samples, time=6.17 seconds)
+
+71/80: VGG16_BN with 134.68M parameters...done in 0.77 sec, total param norm=90.93
+Running evaluation for vgg16_bn...
+testing: top1=1.000, top5=4.570 (10000 eval samples, time=4.67 seconds)
+
+72/80: VGG19 with 139.98M parameters...done in 0.64 sec, total param norm=68.73
+Running evaluation for vgg19...
+testing: top1=1.000, top5=4.470 (10000 eval samples, time=7.14 seconds)
+
+73/80: VGG19_BN with 139.99M parameters...done in 0.92 sec, total param norm=97.79
+Running evaluation for vgg19_bn...
+testing: top1=1.000, top5=4.780 (10000 eval samples, time=4.78 seconds)
+
+79/80: WIDE_RESNET101_2 with 125.04M parameters...done in 3.07 sec, total param norm=278.94
+Running evaluation for wide_resnet101_2...
+testing: top1=4.610, top5=20.200 (10000 eval samples, time=12.48 seconds)
+
+80/80: WIDE_RESNET50_2 with 67.04M parameters...done in 1.64 sec, total param norm=196.83
+Running evaluation for wide_resnet50_2...
+testing: top1=4.880, top5=20.490 (10000 eval samples, time=8.65 seconds)

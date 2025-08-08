@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="Python 3.12 (2231-635-moss)" />
+  </component>
+  <component name="GithubDefaultAccount">
+    <option name="defaultAccountId" value="b034e051-17f6-46e9-a395-c4a41167cdd2" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="py311-ghn" project-jdk-type="Python SDK" />
+</project>

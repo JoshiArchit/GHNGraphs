@@ -1,0 +1,243 @@
+Model: CONVNEXT_BASE with 87.668964 parameters loaded from epoch 9, step 351.
+Running evaluation for CONVNEXT_BASE with 87.67M parameters...
+testing: top1=20.270, top5=45.440 (10000 eval samples, time=3.28 seconds)
+
+Model: CONVNEXT_LARGE with 196.384036 parameters loaded from epoch 9, step 351.
+Running evaluation for CONVNEXT_LARGE with 196.38M parameters...
+testing: top1=20.380, top5=45.120 (10000 eval samples, time=3.45 seconds)
+
+Model: CONVNEXT_SMALL with 49.531588 parameters loaded from epoch 9, step 351.
+Running evaluation for CONVNEXT_SMALL with 49.53M parameters...
+testing: top1=20.750, top5=46.200 (10000 eval samples, time=3.10 seconds)
+
+Model: CONVNEXT_TINY with 27.897028 parameters loaded from epoch 9, step 351.
+Running evaluation for CONVNEXT_TINY with 27.90M parameters...
+testing: top1=19.470, top5=45.180 (10000 eval samples, time=2.60 seconds)
+
+Model: DENSENET121 with 7.056356 parameters loaded from epoch 9, step 351.
+Running evaluation for DENSENET121 with 7.06M parameters...
+testing: top1=44.210, top5=75.100 (10000 eval samples, time=4.01 seconds)
+
+Model: DENSENET161 with 26.6929 parameters loaded from epoch 9, step 351.
+Running evaluation for DENSENET161 with 26.69M parameters...
+testing: top1=45.200, top5=75.160 (10000 eval samples, time=4.76 seconds)
+
+Model: DENSENET169 with 12.65098 parameters loaded from epoch 9, step 351.
+Running evaluation for DENSENET169 with 12.65M parameters...
+testing: top1=44.410, top5=75.330 (10000 eval samples, time=4.74 seconds)
+
+Model: DENSENET201 with 18.285028 parameters loaded from epoch 9, step 351.
+Running evaluation for DENSENET201 with 18.29M parameters...
+testing: top1=44.210, top5=74.270 (10000 eval samples, time=5.17 seconds)
+
+Model: EFFICIENTNET_B0 with 4.135648 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B0 with 4.14M parameters...
+testing: top1=26.970, top5=58.010 (10000 eval samples, time=3.11 seconds)
+
+Model: EFFICIENTNET_B1 with 6.641284 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B1 with 6.64M parameters...
+testing: top1=26.610, top5=57.860 (10000 eval samples, time=3.61 seconds)
+
+Model: EFFICIENTNET_B2 with 7.841894 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B2 with 7.84M parameters...
+testing: top1=23.750, top5=53.080 (10000 eval samples, time=3.61 seconds)
+
+Model: EFFICIENTNET_B3 with 10.849932 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B3 with 10.85M parameters...
+testing: top1=22.710, top5=53.060 (10000 eval samples, time=3.61 seconds)
+
+Model: EFFICIENTNET_B4 with 17.727916 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B4 with 17.73M parameters...
+testing: top1=17.490, top5=45.430 (10000 eval samples, time=4.06 seconds)
+
+Model: EFFICIENTNET_B5 with 28.545684 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B5 with 28.55M parameters...
+testing: top1=7.160, top5=26.100 (10000 eval samples, time=4.38 seconds)
+
+Model: EFFICIENTNET_B6 with 40.966204 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B6 with 40.97M parameters...
+testing: top1=9.620, top5=32.640 (10000 eval samples, time=4.79 seconds)
+
+Model: EFFICIENTNET_B7 with 64.04306 parameters loaded from epoch 9, step 351.
+Running evaluation for EFFICIENTNET_B7 with 64.04M parameters...
+testing: top1=16.110, top5=43.210 (10000 eval samples, time=5.35 seconds)
+
+Model: MNASNET0_5 with 1.065612 parameters loaded from epoch 9, step 351.
+Running evaluation for MNASNET0_5 with 1.07M parameters...
+testing: top1=1.000, top5=5.000 (10000 eval samples, time=2.60 seconds)
+
+Model: MNASNET0_75 with 2.017308 parameters loaded from epoch 9, step 351.
+Running evaluation for MNASNET0_75 with 2.02M parameters...
+testing: top1=1.000, top5=5.000 (10000 eval samples, time=2.63 seconds)
+
+Model: MNASNET1_0 with 3.230412 parameters loaded from epoch 9, step 351.
+Running evaluation for MNASNET1_0 with 3.23M parameters...
+testing: top1=1.000, top5=5.000 (10000 eval samples, time=2.86 seconds)
+
+Model: MNASNET1_3 with 5.129356 parameters loaded from epoch 9, step 351.
+Running evaluation for MNASNET1_3 with 5.13M parameters...
+testing: top1=1.000, top5=5.000 (10000 eval samples, time=2.97 seconds)
+
+Model: MOBILENET_V2 with 2.351972 parameters loaded from epoch 9, step 351.
+Running evaluation for MOBILENET_V2 with 2.35M parameters...
+testing: top1=27.930, top5=58.240 (10000 eval samples, time=2.97 seconds)
+
+Model: MOBILENET_V3_LARGE with 4.330132 parameters loaded from epoch 9, step 351.
+Running evaluation for MOBILENET_V3_LARGE with 4.33M parameters...
+testing: top1=31.010, top5=62.630 (10000 eval samples, time=2.86 seconds)
+
+Model: MOBILENET_V3_SMALL with 1.620356 parameters loaded from epoch 9, step 351.
+Running evaluation for MOBILENET_V3_SMALL with 1.62M parameters...
+testing: top1=25.280, top5=55.670 (10000 eval samples, time=2.68 seconds)
+
+Model: REGNET_X_1_6GF with 8.368436 parameters loaded from epoch 9, step 351.
+Running evaluation for REGNET_X_1_6GF with 8.37M parameters...
+testing: top1=33.260, top5=64.100 (10000 eval samples, time=3.00 seconds)
+
+Model: REGNET_X_3_2GF with 14.388452 parameters loaded from epoch 9, step 351.
+Running evaluation for REGNET_X_3_2GF with 14.39M parameters...
+testing: top1=33.520, top5=64.260 (10000 eval samples, time=3.48 seconds)
+
+Model: REGNET_X_8GF with 37.843748 parameters loaded from epoch 9, step 351.
+Running evaluation for REGNET_X_8GF with 37.84M parameters...
+testing: top1=36.130, top5=67.440 (10000 eval samples, time=3.42 seconds)
+
+Model: REGNET_X_16GF with 52.434436 parameters loaded from epoch 9, step 351.
+Running evaluation for REGNET_X_16GF with 52.43M parameters...
+testing: top1=39.870, top5=70.800 (10000 eval samples, time=3.50 seconds)
+
+Model: REGNET_X_32GF with 105.54266 parameters loaded from epoch 9, step 351.
+Running evaluation for REGNET_X_32GF with 105.54M parameters...
+testing: top1=42.250, top5=73.110 (10000 eval samples, time=15.37 seconds)
+
+Model: REGNET_X_400MF with 5.135076 parameters loaded from epoch 9, step 351.
+Running evaluation for REGNET_X_400MF with 5.14M parameters...
+testing: top1=27.700, top5=58.630 (10000 eval samples, time=2.99 seconds)
+
+Model: REGNET_X_800MF with 6.653956 parameters loaded from epoch 9, step 351.
+Running evaluation for REGNET_X_800MF with 6.65M parameters...
+testing: top1=31.630, top5=62.210 (10000 eval samples, time=2.85 seconds)
+
+Model: RESNET18 with 11.227812 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNET18 with 11.23M parameters...
+testing: top1=43.250, top5=73.980 (10000 eval samples, time=2.34 seconds)
+
+Model: RESNET34 with 21.335972 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNET34 with 21.34M parameters...
+testing: top1=40.970, top5=72.500 (10000 eval samples, time=2.54 seconds)
+
+Model: RESNET50 with 23.712932 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNET50 with 23.71M parameters...
+testing: top1=34.630, top5=65.190 (10000 eval samples, time=2.96 seconds)
+
+Model: RESNET101 with 42.70506 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNET101 with 42.71M parameters...
+testing: top1=29.190, top5=58.880 (10000 eval samples, time=3.40 seconds)
+
+Model: RESNET152 with 58.348708 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNET152 with 58.35M parameters...
+testing: top1=26.840, top5=56.100 (10000 eval samples, time=4.09 seconds)
+
+Model: RESNEXT50_32X4D with 23.184804 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNEXT50_32X4D with 23.18M parameters...
+testing: top1=33.760, top5=63.630 (10000 eval samples, time=3.05 seconds)
+
+Model: RESNEXT101_32X8D with 86.947236 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNEXT101_32X8D with 86.95M parameters...
+testing: top1=37.750, top5=68.430 (10000 eval samples, time=4.12 seconds)
+
+Model: RESNEXT101_64X4D with 81.611172 parameters loaded from epoch 9, step 351.
+Running evaluation for RESNEXT101_64X4D with 81.61M parameters...
+testing: top1=36.020, top5=67.730 (10000 eval samples, time=16.71 seconds)
+
+Model: SQUEEZENET1_0 with 0.786724 parameters loaded from epoch 9, step 351.
+Running evaluation for SQUEEZENET1_0 with 0.79M parameters...
+testing: top1=12.540, top5=36.450 (10000 eval samples, time=2.26 seconds)
+
+Model: SQUEEZENET1_1 with 0.773796 parameters loaded from epoch 9, step 351.
+Running evaluation for SQUEEZENET1_1 with 0.77M parameters...
+testing: top1=12.000, top5=35.740 (10000 eval samples, time=2.26 seconds)
+
+Model: SWIN_B with 86.845724 parameters loaded from epoch 9, step 351.
+Running evaluation for SWIN_B with 86.85M parameters...
+testing: top1=35.060, top5=65.870 (10000 eval samples, time=5.55 seconds)
+
+Model: SWIN_S with 48.914158 parameters loaded from epoch 9, step 351.
+Running evaluation for SWIN_S with 48.91M parameters...
+testing: top1=33.660, top5=64.200 (10000 eval samples, time=4.51 seconds)
+
+Model: SWIN_T with 27.596254 parameters loaded from epoch 9, step 351.
+Running evaluation for SWIN_T with 27.60M parameters...
+testing: top1=34.080, top5=64.910 (10000 eval samples, time=3.56 seconds)
+
+Model: SWIN_V2_B with 87.008348 parameters loaded from epoch 9, step 351.
+Running evaluation for SWIN_V2_B with 87.01M parameters...
+testing: top1=20.540, top5=48.670 (10000 eval samples, time=6.61 seconds)
+
+Model: SWIN_V2_S with 49.045342 parameters loaded from epoch 9, step 351.
+Running evaluation for SWIN_V2_S with 49.05M parameters...
+testing: top1=22.730, top5=51.110 (10000 eval samples, time=5.51 seconds)
+
+Model: SWIN_V2_T with 27.65947 parameters loaded from epoch 9, step 351.
+Running evaluation for SWIN_V2_T with 27.66M parameters...
+testing: top1=24.390, top5=52.980 (10000 eval samples, time=4.03 seconds)
+
+Model: VGG11 with 129.176036 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG11 with 129.18M parameters...
+testing: top1=38.720, top5=70.950 (10000 eval samples, time=2.56 seconds)
+
+Model: VGG11_BN with 129.18154 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG11_BN with 129.18M parameters...
+testing: top1=43.150, top5=74.610 (10000 eval samples, time=2.63 seconds)
+
+Model: VGG13 with 129.360548 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG13 with 129.36M parameters...
+testing: top1=38.070, top5=69.940 (10000 eval samples, time=2.65 seconds)
+
+Model: VGG13_BN with 129.366436 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG13_BN with 129.37M parameters...
+testing: top1=45.040, top5=75.550 (10000 eval samples, time=2.73 seconds)
+
+Model: VGG16 with 134.670244 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG16 with 134.67M parameters...
+testing: top1=28.390, top5=59.520 (10000 eval samples, time=2.77 seconds)
+
+Model: VGG16_BN with 134.678692 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG16_BN with 134.68M parameters...
+testing: top1=42.100, top5=73.960 (10000 eval samples, time=2.84 seconds)
+
+Model: VGG19 with 139.97994 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG19 with 139.98M parameters...
+testing: top1=22.210, top5=51.760 (10000 eval samples, time=3.62 seconds)
+
+Model: VGG19_BN with 139.990948 parameters loaded from epoch 9, step 351.
+Running evaluation for VGG19_BN with 139.99M parameters...
+testing: top1=35.220, top5=68.740 (10000 eval samples, time=3.02 seconds)
+
+Model: SHUFFLENET_V2_X0_5 with 0.444292 parameters loaded from epoch 9, step 351.
+Running evaluation for SHUFFLENET_V2_X0_5 with 0.44M parameters...
+testing: top1=27.780, top5=59.360 (10000 eval samples, time=2.77 seconds)
+
+Model: SHUFFLENET_V2_X1_0 with 1.356104 parameters loaded from epoch 9, step 351.
+Running evaluation for SHUFFLENET_V2_X1_0 with 1.36M parameters...
+testing: top1=31.240, top5=63.160 (10000 eval samples, time=2.81 seconds)
+
+Model: SHUFFLENET_V2_X1_5 with 2.581124 parameters loaded from epoch 9, step 351.
+Running evaluation for SHUFFLENET_V2_X1_5 with 2.58M parameters...
+testing: top1=34.650, top5=66.060 (10000 eval samples, time=2.94 seconds)
+
+Model: SHUFFLENET_V2_X2_0 with 5.549896 parameters loaded from epoch 9, step 351.
+Running evaluation for SHUFFLENET_V2_X2_0 with 5.55M parameters...
+testing: top1=34.640, top5=65.460 (10000 eval samples, time=2.89 seconds)
+
+Model: WIDE_RESNET101_2 with 125.042596 parameters loaded from epoch 9, step 351.
+Running evaluation for WIDE_RESNET101_2 with 125.04M parameters...
+testing: top1=35.740, top5=67.420 (10000 eval samples, time=3.69 seconds)
+
+Model: WIDE_RESNET50_2 with 67.03914 parameters loaded from epoch 9, step 351.
+Running evaluation for WIDE_RESNET50_2 with 67.04M parameters...
+testing: top1=34.840, top5=65.870 (10000 eval samples, time=3.46 seconds)
+
+Model: GOOGLENET with 10.237388 parameters loaded from epoch 9, step 351.
+Running evaluation for GOOGLENET with 10.24M parameters...
+testing: top1=30.320, top5=63.770 (10000 eval samples, time=3.37 seconds)
