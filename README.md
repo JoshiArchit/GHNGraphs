@@ -1,4 +1,6 @@
 # Summary
+> Final Report : [Studying Degradation in Graph HyperNetworks](https://drive.google.com/file/d/10jfKO9ls6Bn8A-ELZ9hs_JuFY1Chceb6/view?usp=sharing)
+
 This is just some helper code that can make graph generation more convenient.
 The prerequisite is the GHN output file cleaned for parsing. 
 Ideal format but you can tweak the parseOutput() function to accommodate your log format-
